@@ -1,52 +1,68 @@
-[![墨唤笔记 Inkprompt — 画一颗星，重点就入本。Android 平板手写笔记与 PDF 复习工具。](docs/assets/cover.png)](https://jam2625.github.io/Inkprompt/)
+[![墨唤笔记 Inkprompt — 圈出疑问，留下重点。圈选问 AI、即时翻译与重点收录。](docs/assets/cover.png)](https://jam2625.github.io/Inkprompt/)
 
 <div align="center">
-  <strong><a href="https://jam2625.github.io/Inkprompt/">打开作品展示页 ↗</a></strong>　 · 　<a href="https://jam2625.github.io/Inkprompt/#try">试试手写标记</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#screens">查看实机画面</a>　 · 　<a href="#技术实现">技术实现</a>
+  <strong><a href="https://github.com/jam2625/Inkprompt/releases/download/v0.4.12/Inkprompt-0.4.12.apk">下载安卓 APK ↓</a></strong>　 · 　<a href="https://jam2625.github.io/Inkprompt/">作品展示页 ↗</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#try">在线试圈选</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#screens">实机画廊</a>
+  <br><sub>Android 9.0 及以上　/　v0.4.12 可调试测试版　/　134 MiB</sub>
 </div>
 
 ## 墨唤笔记 · Inkprompt
 
-上课时在讲义旁画了一颗星，考前还得翻几十页去找。**墨唤笔记**把这颗星变成一个入口：它将相邻的内容收进重点本，也记住了那一页的具体位置。
+读到英文讲义里的 *the slope of the tangent line*，你想知道的也许不只是「切线斜率」怎么翻译，而是**为什么导数就是切线的斜率**。
 
-这是墨启创新团队为**第二十届全国大学生软件创新大赛**制作的 Android 平板笔记应用。网页可直接体验收录和回查流程，无需安装或登录。
+**不用截图切换应用，也不用把公式重新打一遍。** 在讲义上圈出卡住的那一步，向 AI 追问；遇到陌生术语，划词或框选，译文就在原文旁边。把这段推导收入重点本，复习时点一下，就能回到原页，看到当时的手写批注。
 
-### 三种笔迹，三本复习本
+**墨启创新团队**　/　第二十届全国大学生软件创新大赛　/　Android 平板手写笔记应用
+
+## 一页讲义，三种用法
+
+### 01　圈选问 AI：只问没看懂的那一步
+
+用套索选出一行公式或一段手写推导，在「问问 AI」里选择「AI 讲解」，针对选区继续追问。左边保留原页，右边显示回答，拖动中间的手柄就能给较长的推导腾出空间。
+
+[![实机示例：左侧是讲义里的不等式，右侧回答“这个公式是什么意思？”](docs/assets/explain.png)](docs/assets/explain.png)
+
+[查看问答与资料范围选择界面](docs/assets/assistant.jpg)　·　[在线体验选区追问 →](https://jam2625.github.io/Inkprompt/#try)
+
+### 02　即时翻译：正文划词，图表框选
+
+英文 PDF 中可选取的文字，用「划词翻译」；嵌在图里、没法逐个复制的术语，用「框选翻译」。译文在右侧展开，读者可以直接对照原句、公式和图示。
+
+| 划词翻译 · 卷积的定义 | 框选翻译 · 图中的四组术语 |
+| :---: | :---: |
+| [![划选正文中的卷积定义，右侧显示译文](docs/assets/translate.jpg)](docs/assets/translate.jpg) | [![框选图中四组术语，在右侧查看译文](docs/assets/region.jpg)](docs/assets/region.jpg) |
+
+### 03　收入重点本：保留原文，也保留位置
+
+用套索圈住定义、公式或批注，点「收入重点本」。复习时按学科、笔记或掌握状态筛选，点「回到原页」看前后文。后来补写在收录范围里的批注，也能在重点本看到。
+
+[![实机示例：重点本展示第 25 页的定义、公式和回到原页入口](docs/assets/review.png)](docs/assets/review.png)
+
+### 课堂快捷标记
+
+老师讲得快时，不必每次都打开菜单。用三种笔迹把内容分送到不同的复习本，收录后还能微调边界、改类或撤销。
 
 | 在原页上 | 收到哪里 | 复习时 |
 | :--- | :--- | :--- |
-| 在定义旁画一颗 **☆ 五角星** | **重点本** · 相邻段落 | 回到原页，重读定义前后的推导 |
-| 在等式下画一道 **下划线** | **公式本** · 上方公式 | 对照原文，补全符号说明和适用条件 |
-| 在题目旁写一个 **！感叹号** | **错题本** · 对应题目 | 遮住原解，独立重做，再逐步核对 |
+| 在定义旁画五角星 | **重点本** · 相邻段落 | 回到原页核对推导 |
+| 在公式下画下划线 | **公式本** · 上方公式 | 核对符号说明和适用条件 |
+| 在题目旁写感叹号 | **错题本** · 对应题目 | 遮住答案，重做后逐步对照 |
 
-想精确划定范围时，可以用套索直接圈选。收录后仍可预览、微调边界、改类或撤销。
+[试试三种标记](https://jam2625.github.io/Inkprompt/#marks)　·　[查看收录边界](docs/assets/collect.png)　·　[查看错题重做](docs/assets/practice.jpg)
 
-## 跟着一条定义，从听课到复习
+## 安卓下载与试用
 
-**01　课堂标记**　图中的星号标出一条定义。绿色选区把不等式一起收好，没有带入下一段。
+<p align="left"><a href="https://jam2625.github.io/Inkprompt/#download"><img src="docs/assets/download.png" width="150" alt="扫描二维码，打开安卓下载页"></a></p>
 
-[![平板实机画面：在定义左侧画星，查看收录范围以及预览、改类、微调和撤销入口](docs/assets/collect.png)](docs/assets/collect.png)
+**[下载 Inkprompt-0.4.12.apk](https://github.com/jam2625/Inkprompt/releases/download/v0.4.12/Inkprompt-0.4.12.apk)**　·　[版本说明与文件校验](https://github.com/jam2625/Inkprompt/releases/tag/v0.4.12)　·　[无需安装，直接体验](https://jam2625.github.io/Inkprompt/#try)
 
-**02　课后回查**　重点本里仍能看到来源笔记和第 25 页。点击「回到原页」补写批注，复习条目会显示选区内的更新。
-
-[![复习本实机画面：按学科、笔记和掌握状态筛选，点击回到原页](docs/assets/review.png)](docs/assets/review.png)
-
-**03　对照学习**　碰到难懂的英文定义，划选后对照译文。遇到没做对的题，先遮住答案，再动笔重做。
-
-| 划词翻译 · 原文与译文并排 | 遮挡重做 · 独立写出下一步 |
-| :---: | :---: |
-| [![在右侧阅读卷积定义的中文译文](docs/assets/translate.jpg)](docs/assets/translate.jpg) | [![遮挡已有解法，在右侧重做积分题](docs/assets/practice.jpg)](docs/assets/practice.jpg) |
-
-[查看分屏问答实机图](docs/assets/assistant.jpg)　·　[浏览全部画面与操作说明 →](https://jam2625.github.io/Inkprompt/#screens)
+- Android 9.0 及以上，建议使用平板与手写笔。请使用非敏感测试资料，更新前先导出备份。暂不提供 iOS 版。
+- 本地书写、PDF 批注、收录和回查无需联网。**AI 讲解和翻译需要自行配置模型服务与 API Key**，可能产生费用。涉及图像时需支持视觉输入。问题、相关对话和选定资料会发送给配置的服务商，自由提问默认不附加当前 PDF。
+- 网页使用固定例题、预设问答和译文，不调用真实 AI 服务。首图为功能示意，实机截图中部分位置带有操作标注。
 
 ## 技术实现
 
-- **笔迹识别**　Kotlin 模块在端侧对笔画重采样，结合点云匹配与几何条件区分标记和普通书写，再根据笔迹位置与版面选取内容。
-- **原页关联**　复习条目保留来源页和区域。预览从原页读取该范围内的内容，不必为每次修改重新截图。
-- **平板交互**　使用 Jetpack Compose 与 AndroidX Ink 实现书写和编辑，以 Room 管理本地数据，支持 PDF 批注与分屏学习。
-- **数据边界**　记笔记、批注、收录和回查可离线使用。AI 问答、翻译和联网转写需自行配置服务；相关问题、对话和所选资料会发送给该服务商。自由提问默认不附加当前 PDF。
+- **选区与分屏**　使用 Kotlin、Jetpack Compose 和 AndroidX Ink 管理手写与页面交互。PDF 优先提取文字，图像任务按选区渲染原页内容，供相应的模型处理。
+- **本地笔迹识别**　对笔画重采样，使用点云匹配和几何条件区分手写标记与普通笔迹，再结合字高、行距和位置判断收录范围。
+- **原页关联**　用 Room 保存来源页、区域与关联笔迹。复习条目可回查原文，不需要每次修改后重新截图。
 
-### 版本与展示范围
-
-**Android 9.0+　/　v0.4.12 测试版　/　墨启创新团队**
-
-此仓库提供作品介绍、带操作标注的平板实机画面和[网页演示源码](docs/)。网页使用固定例题模拟交互，不调用 AI 服务，也不上传笔迹。首图是功能示意，实际界面以应用为准。Android 工程与测试安装包由团队单独管理，不在本仓库分发。
+本仓库提供[展示网站源码](docs/)、实机画面和安卓测试安装包。Android 应用工程由团队私下维护。Release 中的 Source code 是展示网站源码，不是安装包。
