@@ -1,7 +1,7 @@
 [![墨唤笔记 Inkprompt — 墨迹即指令 · 手写归档、圈选问 AI、即时翻译与原页回查。](docs/assets/cover.png)](https://jam2625.github.io/Inkprompt/)
 
 <div align="center">
-  <strong><a href="https://github.com/jam2625/Inkprompt/releases/download/v0.4.12/Inkprompt-0.4.12.apk">下载安卓 APK ↓</a></strong>　 · 　<a href="https://jam2625.github.io/Inkprompt/">作品展示页 ↗</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#marks">试写一笔</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#try">在线试圈选</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#screens">实机画廊</a>
+  <strong><a href="https://github.com/jam2625/Inkprompt/releases/download/v0.4.12/Inkprompt-0.4.12.apk">下载安卓 APK ↓</a></strong>　 · 　<a href="https://jam2625.github.io/Inkprompt/">作品展示页 ↗</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#highlights">七项创新亮点</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#marks">试写一笔</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#try">在线试圈选</a>　 · 　<a href="https://jam2625.github.io/Inkprompt/#screens">实机画廊</a>
   <br><sub>Android 9.0 及以上　/　v0.4.12 可调试测试版　/　134 MiB</sub>
 </div>
 
@@ -11,18 +11,27 @@
 
 老师已经开始讲下一步，你只来得及在公式下面划一道线。下课打开公式本，公式和来源页码都在，点一下就能回到当时的推导。
 
-**怎样消除手写学习中的「机械摩擦」？** 用墨唤笔记在 Android 平板上书写，标记的位置告诉应用收哪一段，笔形告诉它放进哪一本。你不用停下来截图、切换笔记本、粘贴，再记下页码。想弄懂推导时，直接圈选问 AI；读英文讲义时，划词或框选就能对照译文。
+墨唤笔记把平板上的手写标记变成操作指令：**笔形决定收进哪一本，位置决定收下哪一段。** 学生可以继续听课，不必停下来截图、粘贴、记页码。
 
-### 01　上课时，随手做的标记就是归档指令
+## 七项创新亮点
 
-| 写在原页上 | 应用在本机做什么 | 收到哪里 |
-| :--- | :--- | :--- |
-| ☆　在定义左侧画一颗星 | 找到右侧相邻的段落 | **重点本** |
-| ＿　在公式下方划线 | 识别线条上方的公式范围 | **公式本** |
-| ！　在错题左侧写感叹号 | 收录旁边的题目 | **错题本** |
-| 套索圈选图文或手写批注 | 由你指定边界和分类 | 三本任选其一 |
+| 创新方向 | 墨唤笔记的实现 |
+| :--- | :--- |
+| ⭐ **[墨迹即指令](https://jam2625.github.io/Inkprompt/#marks)** | 在定义旁画星、在公式下划线、在错题旁写感叹号，内容就会分别收入重点本、公式本和错题本。 |
+| 🧠 **[圈选式 AI 提问](https://jam2625.github.io/Inkprompt/#try)** | 圈出公式、手写推导或讲义段落，对照原页向 AI 追问没看懂的那一步，不用重新输入公式。 |
+| 🌐 **[即时翻译](docs/assets/region.jpg)** | PDF 正文可以划词翻译，图表和扫描页可以框选翻译。原文与译文并排显示，不用切换应用。 |
+| 📚 **[智能归档](docs/assets/collect.png)** | 除自动归类外，还能用套索把原文和手写批注一起圈进重点本。收录后可以微调边界、改类或撤销。 |
+| 🔗 **[原文动态关联](docs/assets/review.png)** | 从复习本一键回到原页。后来在收录范围内补写的推导，也会出现在复习条目中，不必重新截图。 |
+| 🎙️ **[笔迹与录音关联](https://jam2625.github.io/Inkprompt/#replay)** | 开启课堂录音后，笔迹会关联录音时间点。复习时按笔迹回听当时的讲解，无需来回拖动进度条。 |
+| ✍️ **[复习与巩固](docs/assets/practice.jpg)** | 遮住原解，独立重做错题，再逐步揭开对照。标记「已掌握」后，下次可只看「待复习」的题目。 |
 
-不用先打开分类菜单，也不用另存截图。识别后可以继续写；遇到双栏或密集排版，可以预览、微调边界、改类或撤销收录。撤销不会擦掉原页笔迹。
+[在展示页逐项体验 →](https://jam2625.github.io/Inkprompt/#highlights)　　手写归档可离线使用。AI 提问与翻译需配置模型服务，网页使用预设示例。
+
+## 从课堂标记到课后复习
+
+### 01　随手标记，自动归档
+
+识别后，收录提示会出现在原页。你可以直接继续写，也可以打开预览调整范围。即使撤销收录，原页笔迹也会保留。
 
 [![平板界面：定义旁的标记触发重点收录，可在原页查看收录范围](docs/assets/collect.png)](docs/assets/collect.png)
 

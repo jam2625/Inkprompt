@@ -28,12 +28,16 @@
  <symbol id="star" viewBox="0 0 72 72"><path d="M13 62Q17 46 37 8Q46 32 59 58Q39 48 5 26Q35 24 66 26Q41 39 13 62"/></symbol>
  <symbol id="line" viewBox="0 0 72 72"><path d="M7 42Q30 36 65 38M16 49Q35 44 57 44"/></symbol>
  <symbol id="bang" viewBox="0 0 72 72"><path d="M40 8Q36 24 33 44M31 57l-1 4"/></symbol>
+ <symbol id="shelf-icon" viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="8" y="4" width="5" height="16" rx="1"/><path d="M3 8h5m0 8h5m.5-10L18 5l3.5 14-4.5 1zM16 15l4-1"/></symbol>
+ <symbol id="source-icon" viewBox="0 0 24 24"><path d="M9 14a5 5 0 0 0 7 .1l4-4a5 5 0 0 0-7-7l-2 2M15 10a5 5 0 0 0-7-.1l-4 4a5 5 0 0 0 7 7l2-2"/></symbol>
+ <symbol id="sound-icon" viewBox="0 0 24 24"><rect x="8.5" y="2" width="7" height="13" rx="3.5"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-4 0h8M9 7h2m-2 3h2"/></symbol>
+ <symbol id="practice-icon" viewBox="0 0 24 24"><path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9M8 11l4 4 9-11"/></symbol>
  <symbol id="gh" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.2c-3.23.7-3.91-1.37-3.91-1.37-.53-1.35-1.29-1.71-1.29-1.71-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.41-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.75 0-1.27.45-2.31 1.2-3.12-.12-.3-.52-1.49.12-3.1 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.61.24 2.8.12 3.1.75.81 1.2 1.85 1.2 3.12 0 4.47-2.72 5.45-5.31 5.74.42.36.79 1.07.79 2.15v3.24c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
 </svg>
 <main>
 <div class="opening">
 <header class="wrap"><a class="brand" href="#top"><img src="assets/logo.png" width="40" height="40" alt="">墨唤笔记 <em>Inkprompt</em></a>
-<nav aria-label="页内导航"><a href="#marks">墨迹指令</a><a href="#try">圈选与 AI</a><a href="#screens">实机画面</a><a href="#tech">技术实现</a><a href="#download">安卓下载</a></nav>
+<nav aria-label="页内导航"><a href="#highlights">创新亮点</a><a href="#try">圈选与 AI</a><a href="#screens">实机画面</a><a href="#tech">技术实现</a><a href="#download">安卓下载</a></nav>
 <a class="repo" href="https://github.com/jam2625/Inkprompt" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>GitHub<svg><use href="#up"/></svg></a></header>
 <section class="hero wrap" aria-labelledby="headline">
  <div class="intro"><div class="kicker"><i></i>墨迹即指令 · Ink as API <span>v0.4.12</span></div>
@@ -44,12 +48,63 @@
  <div class="device"><svg class="trail" viewBox="0 0 500 160" aria-hidden="true"><path d="M4 67C105 147 190 4 119 34S210 194 432 116"/></svg><img width="1600" height="1224" src="assets/notebook.png" alt="功能示意：画星收定义，划线收公式，圈选英文讲义在右侧对照 AI 讲解和译文。" fetchpriority="high"></div>
 </section>
 <div class="ribbon"><div class="wrap">
- <span><a href="#marks"><svg><use href="#pen-icon"/></svg>手写归档</a></span>
+ <span><a href="#highlights"><svg><use href="#pen-icon"/></svg>七项亮点</a></span>
  <span><a href="#try" data-shortcut="ask"><svg><use href="#ask-icon"/></svg>圈选问 AI</a></span>
  <span><a href="#try" data-shortcut="translate"><svg><use href="#translate-icon"/></svg>即时翻译</a></span>
  <span><a href="#try" data-shortcut="save"><svg><use href="#bookmark"/></svg>收入重点本</a></span>
 </div></div>
 </div>
+<section id="highlights" class="wrap" aria-labelledby="features-heading">
+ <div class="eyebrow">墨唤笔记 <i></i> Ink as API</div>
+ <h2 id="features-heading">七项创新亮点</h2>
+ <ul class="feature-list">
+  <li>
+   <h3><svg aria-hidden="true"><use href="#pen-icon"/></svg>墨迹即指令</h3>
+   <p>在定义旁画星、在公式下划线、在错题旁写感叹号，内容就会分别收入重点本、公式本和错题本。</p>
+   <a class="feature-action" href="#marks">试写标记 <svg aria-hidden="true"><use href="#right"/></svg></a>
+  </li>
+  <li>
+   <h3><svg aria-hidden="true"><use href="#ask-icon"/></svg>圈选式 AI 提问</h3>
+   <p>圈出公式、手写推导或讲义段落，对照原页向 AI 追问没看懂的那一步，不用重新输入公式。</p>
+   <a class="feature-action" href="#try" data-shortcut="ask">圈选提问 <svg aria-hidden="true"><use href="#right"/></svg></a>
+  </li>
+  <li>
+   <h3><svg aria-hidden="true"><use href="#translate-icon"/></svg>即时翻译</h3>
+   <p>PDF 正文可以划词翻译，图表和扫描页可以框选翻译。原文与译文并排显示，不用切换应用。</p>
+   <a class="feature-action" href="#try" data-shortcut="translate">对照译文 <svg aria-hidden="true"><use href="#right"/></svg></a>
+  </li>
+  <li>
+   <h3><svg aria-hidden="true"><use href="#shelf-icon"/></svg>智能归档</h3>
+   <p>除自动归类外，还能用套索把原文和手写批注一起圈进重点本。收录后可以微调边界、改类或撤销。</p>
+   <a class="feature-action" href="#screens" data-frame="0">收录示例 <svg aria-hidden="true"><use href="#right"/></svg></a>
+  </li>
+  <li>
+   <h3><svg aria-hidden="true"><use href="#source-icon"/></svg>原文动态关联</h3>
+   <p>从复习本一键回到原页。后来在收录范围内补写的推导，也会出现在复习条目中，不必重新截图。</p>
+   <a class="feature-action" href="#screens" data-frame="1">原页回查 <svg aria-hidden="true"><use href="#right"/></svg></a>
+  </li>
+  <li id="replay">
+   <h3><svg aria-hidden="true"><use href="#sound-icon"/></svg>笔迹与录音关联</h3>
+   <p>开启课堂录音后，笔迹会关联录音时间点。复习时按笔迹回听当时的讲解，无需来回拖动进度条。</p>
+   <button class="feature-action" id="audio-steps" aria-expanded="false" aria-controls="audio-guide">回听步骤 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg></button>
+   <div id="audio-guide" hidden>
+    <strong>在安卓应用中回听</strong>
+    <ol>
+     <li>征得同意后，打开「课堂录音」，点「开始录音」，在讲义上写下笔记。</li>
+     <li>点「结束并保存」。复习时，回到写笔记的那一页，打开「课堂录音」中的「录音记录」。</li>
+     <li>找到这节课，点带时间的「回听本页笔迹」，从对应位置开始播放。</li>
+    </ol>
+    <a href="#download">下载安卓测试版 <svg aria-hidden="true"><use href="#right"/></svg></a>
+   </div>
+  </li>
+  <li>
+   <h3><svg aria-hidden="true"><use href="#practice-icon"/></svg>复习与巩固</h3>
+   <p>遮住原解，独立重做错题，再逐步揭开对照。标记「已掌握」后，下次可只看「待复习」的题目。</p>
+   <a class="feature-action" href="#screens" data-frame="5">错题重做 <svg aria-hidden="true"><use href="#right"/></svg></a>
+  </li>
+ </ul>
+ <p class="fine">手写识别与归档在本机完成。网页问答与翻译使用预设示例；安卓端需配置模型服务和 API Key。</p>
+</section>
 <section id="marks" class="wrap block">
  <div class="eyebrow">01 <i></i> 课堂 · 墨迹即指令</div>
  <h2>你继续听课，标记自动归档。</h2>

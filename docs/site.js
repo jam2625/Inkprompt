@@ -403,3 +403,20 @@ for (const el of [$('.gallery'), viewer]) el.onkeydown = e => {
   if (e.key === 'ArrowRight') show(index + 1);
   if (e.key === 'ArrowLeft') show(index - 1);
 };
+
+// Shortcuts from the feature overview open the matching real device screenshot.
+all('[data-frame]').forEach(link => link.addEventListener('click', () => {
+  show(Number(link.dataset.frame));
+}));
+const steps = $('#audio-steps');
+const guide = $('#audio-guide');
+function toggleGuide(open) {
+  steps.setAttribute('aria-expanded', String(open));
+  guide.hidden = !open;
+}
+steps.addEventListener('click', () => toggleGuide(guide.hidden));
+function openAudioLink() {
+  if (location.hash === '#replay') toggleGuide(true);
+}
+window.addEventListener('hashchange', openAudioLink);
+openAudioLink();
