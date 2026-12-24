@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#fafbf5">
-<title>墨唤笔记 Inkprompt — 圈选问 AI、即时翻译与重点收录</title>
-<meta name="description" content="墨启创新团队的 Android 平板手写笔记工具。圈选笔记或 PDF 向 AI 提问，划词或框选翻译，把选区收入重点本。提供 Android 测试版下载。">
-<meta property="og:title" content="墨唤笔记 Inkprompt · 圈选问 AI、即时翻译与重点收录。">
-<meta property="og:description" content="圈出疑问，留下重点。在线体验选区讲解、对照翻译与原页回查，或下载安卓测试版。">
+<title>墨唤笔记 Inkprompt — 墨迹即指令，圈选问 AI、即时翻译</title>
+<meta name="description" content="墨启创新团队的 Android 平板手写笔记工具。手写标记自动分类归档，圈选笔记或 PDF 问 AI，划词或框选即时翻译，从重点本回到原页。提供 Android 测试版下载。">
+<meta property="og:title" content="墨唤笔记 Inkprompt · 墨迹即指令，圈选问 AI、即时翻译。">
+<meta property="og:description" content="落笔是记录，也是指令。体验手写归档、圈选提问、对照翻译和原页回查，或下载安卓测试版。">
 <meta property="og:image" content="https://jam2625.github.io/Inkprompt/assets/cover.png">
 <meta property="og:url" content="https://jam2625.github.io/Inkprompt/">
 <link rel="icon" href="assets/logo.png">
@@ -15,6 +15,7 @@
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="defs">
+ <symbol id="pen-icon" viewBox="0 0 24 24"><path d="M3 17 16 4q2-2 4 0t0 4L7 21l-5 1 1-5Zm11-11 4 4M4 16l4 4M13 21q4-3 9-1"/></symbol>
  <symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
  <symbol id="ask-icon" viewBox="0 0 24 24"><path d="M8 4H5a3 3 0 0 0-3 3v9a3 3 0 0 0 3 3h1v3l4-3h7a3 3 0 0 0 3-3v-2M16 1c0 4-2 6-6 6 4 0 6 2 6 6 0-4 2-6 6-6-4 0-6-2-6-6Z"/></symbol>
  <symbol id="translate-icon" viewBox="0 0 24 24"><path d="M2 6h12M8 3v3M5 9q2 5 6 7M12 6q-1 8-10 12M12 21l5-12 5 12m-8-4h6"/></symbol>
@@ -32,35 +33,67 @@
 <main>
 <div class="opening">
 <header class="wrap"><a class="brand" href="#top"><img src="assets/logo.png" width="40" height="40" alt="">墨唤笔记 <em>Inkprompt</em></a>
-<nav aria-label="页内导航"><a href="#try">圈选体验</a><a href="#screens">实机画面</a><a href="#tech">技术实现</a><a href="#download">安卓下载</a></nav>
+<nav aria-label="页内导航"><a href="#marks">墨迹指令</a><a href="#try">圈选与 AI</a><a href="#screens">实机画面</a><a href="#tech">技术实现</a><a href="#download">安卓下载</a></nav>
 <a class="repo" href="https://github.com/jam2625/Inkprompt" target="_blank" rel="noopener"><svg><use href="#gh"/></svg>GitHub<svg><use href="#up"/></svg></a></header>
 <section class="hero wrap" aria-labelledby="headline">
- <div class="intro"><div class="kicker"><i></i>Android 平板手写笔记 <span>v0.4.12</span></div>
- <h1 id="headline">圈出疑问，<br>留下<strong>重点</strong>。</h1>
- <p>圈选看不懂的推导，向 AI 提问。遇到英文讲义，划词或框选，译文就在旁边。想留到考前复习？把这段内容收入重点本，随时回到原页。</p>
- <div class="ctas"><a class="primary" href="#try">试试圈选 <svg><use href="#right"/></svg></a><a class="get-apk" href="https://github.com/jam2625/Inkprompt/releases/download/v0.4.12/Inkprompt-0.4.12.apk"><svg><use href="#download-icon"/></svg>下载 APK</a></div>
+ <div class="intro"><div class="kicker"><i></i>墨迹即指令 · Ink as API <span>v0.4.12</span></div>
+ <h1 id="headline">落笔是记录，<br>也是<strong>指令</strong>。</h1>
+ <p>在平板上写笔记，画星收重点，划线收公式，写感叹号记错题。圈选推导就能问 AI，遇到英文可划词或框选即时翻译。复习时，从重点本一键回到原页。</p>
+ <div class="ctas"><a class="primary" href="#marks">试写一笔 <svg><use href="#right"/></svg></a><a class="get-apk" href="https://github.com/jam2625/Inkprompt/releases/download/v0.4.12/Inkprompt-0.4.12.apk"><svg><use href="#download-icon"/></svg>下载 APK</a></div>
  <div class="version-note">Android 9.0+　·　可调试测试版　·　134&nbsp;MiB　<a href="#download">扫码下载</a></div></div>
- <div class="device"><svg class="trail" viewBox="0 0 500 160" aria-hidden="true"><path d="M4 67C105 147 190 4 119 34S210 194 432 116"/></svg><img width="1600" height="1224" src="assets/notebook.png" alt="功能示意：圈选英文讲义里的导数定义，右侧对照 AI 讲解和中文译文，并将原句收入重点本。" fetchpriority="high"></div>
+ <div class="device"><svg class="trail" viewBox="0 0 500 160" aria-hidden="true"><path d="M4 67C105 147 190 4 119 34S210 194 432 116"/></svg><img width="1600" height="1224" src="assets/notebook.png" alt="功能示意：画星收定义，划线收公式，圈选英文讲义在右侧对照 AI 讲解和译文。" fetchpriority="high"></div>
 </section>
 <div class="ribbon"><div class="wrap">
+ <span><a href="#marks"><svg><use href="#pen-icon"/></svg>手写归档</a></span>
  <span><a href="#try" data-shortcut="ask"><svg><use href="#ask-icon"/></svg>圈选问 AI</a></span>
  <span><a href="#try" data-shortcut="translate"><svg><use href="#translate-icon"/></svg>即时翻译</a></span>
  <span><a href="#try" data-shortcut="save"><svg><use href="#bookmark"/></svg>收入重点本</a></span>
 </div></div>
 </div>
+<section id="marks" class="wrap block">
+ <div class="eyebrow">01 <i></i> 课堂 · 墨迹即指令</div>
+ <h2>你继续听课，标记自动归档。</h2>
+ <p class="lead">沿虚线写下标记，或点一下试试。打开对应的复习本，再回到原页补写一行，看看复习本里有什么变化。</p>
+ <div class="demo">
+  <div class="desk">
+   <div class="paper" id="page">
+    <div class="folio"><b>高等数学</b><span>第 12 页</span></div>
+    <div class="lesson">导数的几何意义</div>
+    <div class="row" data-item="0"><button class="draw" aria-label="在定义旁画五角星，收入重点本"><svg viewBox="0 0 72 72"><use href="#star"/></svg></button><div class="note">函数在某点的导数，就是曲线在该点的切线斜率。</div></div>
+    <div class="row formula" data-item="1"><div class="note">f ′(x₀) = k = tan α</div><button class="draw" aria-label="给公式画下划线，收入公式本"><svg viewBox="0 0 210 40"><path d="M9 17Q95 9 201 15"/></svg></button></div>
+    <div class="row" data-item="2"><button class="draw" aria-label="在例题旁画感叹号，收入错题本"><svg viewBox="0 0 72 72"><use href="#bang"/></svg></button><div class="note">例：求曲线 y = x² 在点 (1, 1) 处的切线方程。</div></div>
+    <div class="ink-receipt" id="ink-receipt" hidden>
+     <strong id="ink-label" role="status"></strong><button id="annotate">补写一行</button><button id="unmark">撤销收录</button>
+    </div>
+   </div>
+   <div class="paper" id="book" hidden><div class="folio"><b id="book-name"></b><span>待复习</span></div><div class="extract"><div class="source">高等数学　/　第 12 页</div><div class="note" id="excerpt"></div><div id="book-addition" class="ink-added" hidden></div></div><button id="jump" class="primary"><svg><use href="#undo"/></svg>回到原页</button></div>
+  </div>
+  <aside class="controls"><div class="between"><span>识别示意 · 第 12 页</span><button id="reset"><svg><use href="#undo"/></svg>重来</button></div>
+   <div class="pickers" aria-label="选择标记示例">
+    <button data-pick="0"><svg><use href="#star"/></svg><span>五角星<small>收录相邻段落</small></span><b>重点本</b></button>
+    <button data-pick="1"><svg><use href="#line"/></svg><span>下划线<small>收录上方公式</small></span><b>公式本</b></button>
+    <button data-pick="2"><svg><use href="#bang"/></svg><span>感叹号<small>收录旁边的题目</small></span><b>错题本</b></button>
+   </div>
+   <p id="feedback" role="status" aria-live="polite">试着给公式划线，不必先打开菜单选择分类。</p>
+   <button id="next" class="primary"><span>试试划线收公式</span><svg><use href="#right"/></svg></button>
+   <a id="ask-mark" href="#try" hidden>圈选这段内容问 AI <svg><use href="#right"/></svg></a>
+  </aside>
+ </div>
+ <p class="fine">网页按预设区域演示，补写内容为示例。安卓端在本机识别笔形和相邻内容，支持预览、微调边界、改类和撤销收录。</p>
+</section>
 <section id="try" class="wrap block">
- <div class="eyebrow">01 <i></i> 圈选体验</div>
- <h2>读到这里，哪一步没看懂？</h2>
- <p class="lead">在讲义上圈一段，或点选任意一句。试着向 AI 追问、对照译文，再把原句收入重点本。</p>
+ <div class="eyebrow">02 <i></i> 阅读 · 圈选问 AI 与即时翻译</div>
+ <h2>圈出没看懂的那一步。</h2>
+ <p class="lead">在这页英文讲义上圈一段，或点选一句。对照译文、向 AI 追问，再把想复习的原文收入重点本。</p>
  <div class="lab">
   <div class="sheet-side">
    <div class="paper" id="lesson-sheet">
-    <div class="folio"><b>高等数学　/　微分学</b><span>第 12 页</span></div>
+    <div class="folio"><b>高等数学　/　英文讲义</b><span>第 12 页</span></div>
     <h3>导数的几何意义</h3>
     <div class="passages" aria-label="选择讲义段落">
      <button data-passage="0" aria-pressed="true"><span lang="en">The derivative at a point is the slope of the tangent line.</span></button>
-     <button data-passage="1" aria-pressed="false"><span lang="en">A secant line passes through two distinct points on the curve.</span></button>
-     <button data-passage="2" aria-pressed="false"><span lang="en">For f(x) = x², the tangent at x = 1 has slope 2.</span></button>
+     <button data-passage="1" aria-pressed="false"><span lang="en">The tangent slope is f ′(x₀) = k = tan α.</span></button>
+     <button data-passage="2" aria-pressed="false"><span lang="en">Find the tangent line to y = x² at (1, 1).</span></button>
      <svg id="lasso-trace" aria-hidden="true"><path/></svg>
     </div>
    </div>
@@ -85,55 +118,28 @@
  </div>
  <p class="fine">网页仅演示预设问答和译文，笔迹不上传，刷新后清空。平板端使用套索选区提问和收录，翻译从工具栏进入；联网功能需自行配置模型。</p>
 </section>
-<section id="marks" class="wrap block">
- <div class="eyebrow">02 <i></i> 快捷标记</div>
- <h2>老师讲得快？先用一笔记下来。</h2>
- <p class="lead">沿虚线写，或直接点一下。五角星收重点，下划线记公式，感叹号留错题。</p>
- <div class="demo">
-  <div class="desk">
-   <div class="paper" id="page">
-    <div class="folio"><b>高等数学</b><span>第 12 页</span></div>
-    <div class="lesson">导数的几何意义</div>
-    <div class="row" data-item="0"><button class="draw" aria-label="在定义旁画五角星，收入重点本"><svg viewBox="0 0 72 72"><use href="#star"/></svg></button><div class="note">函数在某点的导数，就是曲线在该点的切线斜率。</div></div>
-    <div class="row formula" data-item="1"><div class="note">f ′(x₀) = k = tan α</div><button class="draw" aria-label="给公式画下划线，收入公式本"><svg viewBox="0 0 210 40"><path d="M9 17Q95 9 201 15"/></svg></button></div>
-    <div class="row" data-item="2"><button class="draw" aria-label="在例题旁画感叹号，收入错题本"><svg viewBox="0 0 72 72"><use href="#bang"/></svg></button><div class="note">例：求曲线 y = x² 在点 (1, 1) 处的切线方程。</div></div>
-   </div>
-   <div class="paper" id="book" hidden><div class="folio"><b id="book-name"></b><span>待复习</span></div><div class="extract"><div class="source">高等数学　/　第 12 页</div><div class="note" id="excerpt"></div></div><button id="jump" class="primary"><svg><use href="#undo"/></svg>回到原页</button></div>
-  </div>
-  <aside class="controls"><div class="between"><span>网页交互示意</span><button id="reset"><svg><use href="#undo"/></svg>重来</button></div>
-   <div class="pickers" aria-label="选择标记示例">
-    <button data-pick="0"><svg><use href="#star"/></svg><span>五角星<small>收录相邻段落</small></span><b>重点本</b></button>
-    <button data-pick="1"><svg><use href="#line"/></svg><span>下划线<small>收录上方公式</small></span><b>公式本</b></button>
-    <button data-pick="2"><svg><use href="#bang"/></svg><span>感叹号<small>收录旁边的题目</small></span><b>错题本</b></button>
-   </div>
-   <p id="feedback" role="status" aria-live="polite">不方便手写？点击上面的任一种标记即可体验。</p>
-   <button id="next" class="primary"><span>演示画星</span><svg><use href="#right"/></svg></button>
-  </aside>
- </div>
- <p class="fine">网页使用固定例题演示操作流程，不上传笔迹。平板端会根据实际笔形和版面判断范围，还可用套索圈选、微调边界、改类或撤销。</p>
-</section>
 <section id="screens" class="showcase"><div class="wrap block">
- <div class="eyebrow">03 <i></i> 实机画面</div><h2>左边读原文，右边看讲解和译文。</h2>
+ <div class="eyebrow">03 <i></i> 复习 · 实机画面</div><h2>从课堂上的一笔，到考前的一次重做。</h2>
  <div class="gallery">
  <div class="stages" aria-label="切换应用截图">
-  <button data-slide="0" aria-pressed="true"><span>01</span>分屏问答</button>
-  <button data-slide="1" aria-pressed="false"><span>02</span>框选翻译</button>
-  <button data-slide="2" aria-pressed="false"><span>03</span>划词翻译</button>
-  <button data-slide="3" aria-pressed="false"><span>04</span>重点收录</button>
-  <button data-slide="4" aria-pressed="false"><span>05</span>原页回查</button>
+  <button data-slide="0" aria-pressed="true"><span>01</span>收录范围</button>
+  <button data-slide="1" aria-pressed="false"><span>02</span>原页回查</button>
+  <button data-slide="2" aria-pressed="false"><span>03</span>分屏问答</button>
+  <button data-slide="3" aria-pressed="false"><span>04</span>划词翻译</button>
+  <button data-slide="4" aria-pressed="false"><span>05</span>框选翻译</button>
   <button data-slide="5" aria-pressed="false"><span>06</span>遮挡重做</button>
  </div>
- <div class="frame"><button id="zoom" aria-label="放大当前截图"><img src="assets/explain.png" id="photo" alt="平板应用截图：左侧保留讲义，右侧解释 Lipschitz 连续性" loading="lazy"></button></div>
- <div class="caption"><p id="caption" aria-live="polite">“这个公式是什么意思？” 左边保留讲义里的不等式，右边用文字解释每个量的含义。可以拖动分隔条，也可以接着追问。</p>
+ <div class="frame"><button id="zoom" aria-label="放大当前截图"><img src="assets/collect.png" id="photo" alt="平板应用截图：标记定义并查看重点本收录范围" loading="lazy"></button></div>
+ <div class="caption"><p id="caption" aria-live="polite">定义左边的一颗星，让这段不等式自动进入重点本。遇到分栏或图文混排，可以微调边界，或用套索自己圈选。</p>
  <div class="arrows"><button id="prev" aria-label="上一张"><svg><use href="#right"/></svg></button><button id="forward" aria-label="下一张"><svg><use href="#right"/></svg></button></div></div>
  </div><p class="fine">点击截图可放大。部分画面带有操作标注，工具栏位置可能随版本调整。</p>
 </div></section>
 <section id="tech" class="wrap block">
- <div class="eyebrow">04 <i></i> 技术实现</div><h2>从选区到重点本，原文一直都在。</h2>
+ <div class="eyebrow">04 <i></i> 技术实现</div><h2>平板怎样读懂这一笔？</h2>
  <div class="explain">
-  <article><svg viewBox="0 0 44 44"><path d="M4 32Q13 8 25 6q11 0-6 16Q6 33 11 37q3 3 11-7t6 0q0 7 12-4"/><circle cx="25" cy="6" r="2"/><circle cx="11" cy="37" r="2"/></svg><h3>选区里的文字和图像</h3><p>选中 PDF 文本时优先提取文字。公式、手写批注和扫描图像可以按选区渲染成图，交给支持图像输入的模型讲解或翻译。</p></article>
-  <article><svg viewBox="0 0 44 44"><rect x="6" y="5" width="26" height="31" rx="3"/><path d="M13 14h12M13 20h7M13 26h9M14 40h21q4 0 4-4V13"/></svg><h3>留住页码和位置</h3><p>每条收录都指向来源笔记中的一块区域。补写推导后，再打开复习本就能看到区域内的新批注。点「回到原页」，还能读到前后文。</p></article>
-  <article><svg viewBox="0 0 44 44"><rect x="3" y="6" width="38" height="31" rx="5"/><path d="M24 6v31M10 15h7M10 21h7M10 27h4M32 15q0 6-5 6 5 0 5 6 0-6 5-6-5 0-5-6Z"/></svg><h3>离线记，按需问</h3><p>书写、PDF 批注、收录和回查可离线使用。AI 服务由使用者配置，联网时会发送问题、相关对话及选定资料。自由提问默认不附带当前 PDF。</p></article>
+  <article><svg viewBox="0 0 44 44"><path d="M4 32Q13 8 25 6q11 0-6 16Q6 33 11 37q3 3 11-7t6 0q0 7 12-4"/><circle cx="25" cy="6" r="2"/><circle cx="11" cy="37" r="2"/></svg><h3>识别笔形，也看落笔位置</h3><p>在本机比对笔画轨迹，再结合字高、行距和相邻内容判断范围。例如，题目左边的感叹号可以收录错题，句尾的感叹号则应保留为标点。</p></article>
+  <article><svg viewBox="0 0 44 44"><rect x="6" y="5" width="26" height="31" rx="3"/><path d="M13 14h12M13 20h7M13 26h9M14 40h21q4 0 4-4V13"/></svg><h3>记住原页和书写时刻</h3><p>复习本保留来源页与选区。原处补写的推导，复习时也能看到。若当时开启了课堂录音，还能按笔迹的时间点回听老师的讲解。</p></article>
+  <article><svg viewBox="0 0 44 44"><rect x="3" y="6" width="38" height="31" rx="5"/><path d="M24 6v31M10 15h7M10 21h7M10 27h4M32 15q0 6-5 6 5 0 5 6 0-6 5-6-5 0-5-6Z"/></svg><h3>本地归档，按需问 AI</h3><p>书写和分类无需联网。主动提问或翻译时，可引用 PDF 文字或选区图像。问题、相关对话和指定资料会发送给配置的模型服务，图片需视觉模型。</p></article>
  </div>
  <div class="stack"><b>Android 9.0+</b><span>Kotlin</span><span>Jetpack Compose</span><span>AndroidX Ink</span><span>Room</span><span>PDFBox</span></div>
 </section>
@@ -143,13 +149,13 @@
   <h2>在自己的平板上试一页。</h2>
   <p class="lead">v0.4.12　·　Android 9.0+　·　134&nbsp;MiB</p>
   <div class="ctas"><a class="primary" href="https://github.com/jam2625/Inkprompt/releases/download/v0.4.12/Inkprompt-0.4.12.apk"><svg><use href="#download-icon"/></svg>下载安卓 APK</a><a href="https://github.com/jam2625/Inkprompt/releases/tag/v0.4.12">版本与校验信息 <svg><use href="#up"/></svg></a></div>
-  <p class="fine">原签名可调试测试版，请用非敏感资料试用。已有版本请先导出备份。暂不提供 iOS 版。<br>AI 讲解与翻译需自行配置模型和 API Key，可能产生费用。<br>微信内无法下载时，请用系统浏览器打开本页。</p>
+  <p class="fine">原签名可调试测试版，请用非敏感资料试用。已有版本请先导出备份。暂不提供 iOS 版。<br>AI 讲解与翻译需自配模型和 API Key，可能收费。<br>微信内无法下载时，请用系统浏览器打开本页。</p>
  </div>
  <figure><img src="assets/download.png" alt="扫码打开墨唤笔记安卓下载页" width="148" height="148"><figcaption>手机或平板扫码下载</figcaption></figure>
 </section>
 </main>
 <footer><div class="wrap"><div><a class="brand" href="#top"><img src="assets/logo.png" width="38" height="38" alt="">墨唤笔记 <em>Inkprompt</em></a><p>墨启创新团队　/　第二十届全国大学生软件创新大赛</p></div><div><a href="https://github.com/jam2625/Inkprompt" target="_blank" rel="noopener">GitHub <svg><use href="#up"/></svg></a><a href="#download">安卓下载</a><a href="#top">回到顶部 ↑</a></div></div></footer>
-<dialog id="viewer" aria-label="查看实机截图"><form method="dialog"><a id="original" href="assets/explain.png" target="_blank" rel="noopener">查看原图 ↗</a><button aria-label="关闭大图">关闭 ×</button></form><img alt=""></dialog>
+<dialog id="viewer" aria-label="查看实机截图"><form method="dialog"><a id="original" href="assets/collect.png" target="_blank" rel="noopener">查看原图 ↗</a><button aria-label="关闭大图">关闭 ×</button></form><img alt=""></dialog>
 <script src="site.js"></script>
 </body>
 </html>

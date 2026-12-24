@@ -361,7 +361,7 @@ h1 strong:after {
 }
 
 .ribbon span {
-  width: 33.333%;
+  width: 25%;
   justify-content: center;
   gap: 15px;
   font-size: 17px;
@@ -1578,7 +1578,7 @@ footer .wrap>div+div a {
   color: #b67619;
 }
 
-#try {
+#marks {
   padding-bottom: 0;
 }
 
@@ -2065,4 +2065,55 @@ footer .wrap>div+div a {
   footer .wrap>div+div {
     gap: 21px;
   }
+}
+
+/* Class notes: one mark, a linked entry, and a return to the source. */
+.ribbon span:first-child svg { color: #bc7b19; }
+.ribbon span:nth-child(2) svg { color: var(--teal); }
+.ribbon span:nth-child(3) svg { color: #467ca0; }
+.ribbon span:last-child svg { color: #be5846; }
+.ink-receipt, #ask-mark {
+  display: flex;
+  align-items: center;
+  color: var(--teal);
+  font-size: 14px;
+}
+.ink-receipt {
+  flex-wrap: wrap;
+  gap: 4px 17px;
+  padding-top: 12px;
+  margin-top: 14px;
+  border-top: 1px solid #adcbc0;
+}
+.ink-receipt strong { margin-right: auto; }
+.ink-receipt button { padding: 6px 0; }
+.ink-receipt button:hover, #ask-mark:hover { text-decoration: underline; text-underline-offset: 4px; }
+#unmark { color: #835347; }
+.ink-added {
+  display: block;
+  font: 600 18px/1.65 'KaiTi', 'STKaiti', serif;
+  letter-spacing: .01em;
+  color: #147260;
+  margin-top: 3px;
+}
+#ask-mark { justify-content: center; gap: 9px; margin-top: 16px; padding: 5px; grid-column: 1/-1; font-weight: 600; }
+#ask-mark svg { width: 17px; }
+.pickers button.taken b::before { content: '✓ '; }
+@media (max-width: 970px) {
+  nav { gap: 12px; font-size: 14px; }
+  .ink-receipt { gap: 4px 12px; font-size: 13px; }
+}
+@media (max-width: 850px) {
+  #ask-mark { margin-top: 0; }
+}
+@media (max-width: 700px) {
+  .ink-receipt { font-size: 12px; gap: 3px 10px; }
+  .ink-added { font-size: 16px; }
+  .pickers b { display: block; margin: 0; font-size: 12px; }
+  .pickers button { gap: 2px; }
+  .ribbon span a { white-space: nowrap; font-size: clamp(11px,3vw,15px); }
+  .controls { gap: 9px; }
+}
+@media (max-width: 370px) {
+  h1 { font-size: 12.1vw; }
 }
